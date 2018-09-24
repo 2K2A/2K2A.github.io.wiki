@@ -3,3 +3,4 @@
 * [Swedish Signs](http://www.cvl.isy.liu.se/research/datasets/traffic-signs-dataset/)
 * [Belgian Signs](https://btsd.ethz.ch/shareddata/)
 * [German Signs](http://benchmark.ini.rub.de/?section=gtsrb&subsection=dataset)
+* [LISA-TS Dataset](http://cvrr.ucsd.edu/vivachallenge/index.php/signs/sign-detection/)
